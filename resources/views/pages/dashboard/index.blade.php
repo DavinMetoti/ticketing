@@ -1,0 +1,7 @@
+@extends('pages.page')
+@section('page-content')
+<div class="dashboard">
+    <h1>Dashboard</h1>
+    <p>Welcome to your dashboard!</p>
+</div>
+@endsection

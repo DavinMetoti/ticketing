@@ -1,0 +1,58 @@
+@extends('layout.app')
+
+@section('content')
+<div class="row vh-100 g-0">
+    <div class="col-lg-6 position-relative d-none d-lg-block">
+        <div class="bg-holder" style="background-image: url('{{ asset('assets/img/bg/2741421_368144-PC797F-969.jpg') }}');"></div>
+        <!--/.bg-holder-->
+    </div>
+    <div class="col-lg-6">
+        <div class="row flex-center h-100 g-0 px-4 px-sm-0">
+            <div class="col col-sm-6 col-lg-7 col-xl-6">
+                <div class="text-center mb-4">
+                    <h3 class="text-body-highlight">Sign Up</h3>
+                    <p class="text-body-tertiary">Create your account today</p>
+                </div>
+                <form id="registerForm">
+                    <div class="mb-3 text-start">
+                        <label class="form-label" for="name">Name</label>
+                        <input class="form-control" id="name" type="text" placeholder="Name" required />
+                    </div>
+                    <div class="mb-3 text-start">
+                        <label class="form-label" for="email">Email address</label>
+                        <input class="form-control" id="email" type="email" placeholder="name@example.com" required />
+                    </div>
+                    <div class="row g-3 mb-3">
+                        <div class="col-sm-6">
+                            <label class="form-label" for="password">Password</label>
+                            <div class="position-relative" data-password="data-password">
+                                <input class="form-control form-icon-input pe-6" id="password" type="password" placeholder="Password" data-password-input="data-password-input" required />
+                                <button type="button" class="btn px-3 py-0 h-100 position-absolute top-0 end-0 fs-7 text-body-tertiary" data-password-toggle="data-password-toggle">
+                                    <span class="uil uil-eye show"></span>
+                                    <span class="uil uil-eye-slash hide"></span>
+                                </button>
+                            </div>
+                        </div>
+                        <div class="col-sm-6">
+                            <label class="form-label" for="confirmPassword">Confirm Password</label>
+                            <div class="position-relative" data-password="data-password">
+                                <input class="form-control form-icon-input pe-6" id="confirmPassword" type="password" placeholder="Confirm Password" data-password-input="data-password-input" required />
+                                <button type="button" class="btn px-3 py-0 h-100 position-absolute top-0 end-0 fs-7 text-body-tertiary" data-password-toggle="data-password-toggle">
+                                    <span class="uil uil-eye show"></span>
+                                    <span class="uil uil-eye-slash hide"></span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 mb-3">Sign up</button>
+                    <div class="text-center">
+                        <a class="fs-9 fw-bold" href="{{ route('auth.login.index') }}">Sign in to an existing account</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script type="module" src="{{ asset('js/auth/register.js') }}"></script>
+@endsection
